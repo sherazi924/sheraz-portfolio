@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheraz. - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Sheraz Ahmed</div>
+        
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#" class="btn-primary desktop-btn">Download Resume</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <p class="greeting">Hey, I am Sheraz <span class="wave">👋</span></p>
+            <h1>I am a <br><span id="typewriter" class="highlight">App Developer</span></h1>
+            <p class="description">
+                Crafting scalable applications and intelligent backends. Specializing in mobile development, database architecture, and training machine learning models.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">View My Work</a>
+                <a href="#contact" class="btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        
+        <div class="hero-image reveal">
+            <div class="avatar-placeholder">
+                <img src="./src/avatar.png" alt="Sheraz 3D Avatar">
+            </div>
+            <div class="floating-icon icon-1">📱</div> 
+            <div class="floating-icon icon-2">🧠</div> 
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2 class="section-title reveal">My Tech Stack</h2>
+        <div class="skills-container reveal">
+            <span class="skill-tag"><i class="fas fa-mobile-alt"></i> App Development</span>
+            <span class="skill-tag"><i class="fab fa-python"></i> Python & FastAPI</span>
+            <span class="skill-tag active"><i class="fab fa-js-square"></i> TypeScript</span> 
+            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+            <span class="skill-tag"><i class="fab fa-html5"></i> HTML5 / CSS3</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> MongoDB & Firebase</span>
+            <span class="skill-tag"><i class="fab fa-wordpress"></i> WordPress</span>
+        </div>
+    </section>
+
+    <section id="experience" class="experience-section">
+        <h2 class="section-title reveal">My Experience</h2>
+        <div class="experience-container reveal">
+            <div class="experience-card">
+                <div class="exp-date">June 2025 - Feb 2026</div>
+                <h3>Senior App Developer</h3>
+                <p>Managed and developed advanced application features, focusing on seamless user experience, responsive database integration, and robust backend architecture.</p>
+            </div>
+            
+            <div class="experience-card" style="margin-top: 30px;">
+                <div class="exp-date">June 2024 - March 2025</div>
+                <h3>App Developer - Sky larks</h3>
+                <p>Developed core application features for a food-related mobile platform, enhancing UI/UX and optimizing backend API performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2 class="section-title reveal">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card reveal">
+                <div class="project-icon">🛠️</div>
+                <h3>Asan Mazdoor App</h3>
+                <p>A platform connecting customers with skilled laborers featuring location-based search and sentiment analysis for reviews. Powered by a robust FastAPI and Firebase backend.</p>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-icon">🌐</div>
+                <h3>Multilingual ML Model</h3>
+                <p>Trained and fine-tuned BERT and XLM-RoBERTa models for accurate sentiment analysis across English, Urdu, and Roman Urdu datasets.</p>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-icon">✨</div>
+                <h3>Spotlight App</h3>
+                <p>A feature-rich mobile application focused on delivering a highly interactive and seamless mobile user experience.</p>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-icon">📝</div>
+                <h3>Quiz Vendor Website</h3>
+                <p>An interactive, full-stack web platform designed for creating, managing, and delivering dynamic quizzes seamlessly.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2 class="section-title reveal">Get In Touch</h2>
+        <p class="contact-desc reveal">Feel free to reach out to me for any project inquiries or collaborations.</p>
+        
+        <div class="contact-container reveal">
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <h3>Email</h3>
+                <a href="mailto:sherazahmedahmed936@gmail.com" class="contact-link">sherazahmedahmed936@gmail.com</a>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                <h3>Phone</h3>
+                <a href="tel:03105377373" class="contact-link">03105377373</a>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+                <h3>Instagram</h3>
+                <a href="https://instagram.com/sherazi.private" target="_blank" class="contact-link">@sherazi.private</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sheraz Ahmed. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
